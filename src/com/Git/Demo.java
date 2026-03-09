@@ -10,8 +10,8 @@ public class Demo {
 		System.out.println(a+b);
         Path path = Paths.get("example.txt");
 
-        System.out.println("File path: " + path);
-        System.out.println("Absolute path: " + path.toAbsolutePath());
+        //System.out.println("File path: " + path);
+        //System.out.println("Absolute path: " + path.toAbsolutePath());
     
 	}
 }
